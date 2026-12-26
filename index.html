@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My Daily Tasks</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <p class="date">Saturday, 26 December 2026</p>
+    <h1>My Daily Tasks</h1>
+  </header>
+  <main>
+    <form aria-label="New task">
+      <label>Task title
+        <input name="title" placeholder="What needs doing?" required>
+      </label>
+      <label>Due date
+        <input type="date" name="due" required>
+      </label>
+      <label>Priority
+        <select name="priority">
+          <option>Low</option>
+          <option selected>Medium</option>
+          <option>High</option>
+        </select>
+      </label>
+      <button type="button" class="add">Add Task</button>
+    </form>
+
+    <section aria-labelledby="list-title">
+      <div class="toolbar">
+        <h2 id="list-title">Tasks <span>5</span></h2>
+        <div class="filters" role="group" aria-label="Filter tasks">
+          <button aria-pressed="true">All</button>
+          <button aria-pressed="false">Active</button>
+          <button aria-pressed="false">Completed</button>
+        </div>
+      </div>
+      <ul>
+        <li>
+          <label>
+            <input type="checkbox">
+            <span>Review the CSS lesson</span>
+          </label>
+          <span class="priority high">High</span>
+          <time datetime="2026-12-26">26 Dec 2026</time>
+          <div class="actions">
+            <button>Edit</button>
+            <button class="delete">Delete</button>
+          </div>
+        </li>
+        <li>
+          <label>
+            <input type="checkbox">
+            <span>Pick up library books</span>
+          </label>
+          <span class="priority medium">Medium</span>
+          <time datetime="2026-12-26">26 Dec 2026</time>
+          <div class="actions">
+            <button>Edit</button>
+            <button class="delete">Delete</button>
+          </div>
+        </li>
+        <li>
+          <label>
+            <input type="checkbox" checked>
+            <span>Water the balcony plants</span>
+          </label>
+          <span class="priority low">Low</span>
+          <time datetime="2026-12-26">26 Dec 2026</time>
+          <div class="actions">
+            <button>Edit</button>
+            <button class="delete">Delete</button>
+          </div>
+        </li>
+        <li>
+          <label>
+            <input type="checkbox">
+            <span>Sketch the mobile layout</span>
+          </label>
+          <span class="priority high">High</span>
+          <time datetime="2026-12-27">27 Dec 2026</time>
+          <div class="actions">
+            <button>Edit</button>
+            <button class="delete">Delete</button>
+          </div>
+        </li>
+        <li>
+          <label>
+            <input type="checkbox" checked>
+            <span>Back up project files</span>
+          </label>
+          <span class="priority medium">Medium</span>
+          <time datetime="2026-12-27">27 Dec 2026</time>
+          <div class="actions">
+            <button>Edit</button>
+            <button class="delete">Delete</button>
+          </div>
+        </li>
+      </ul>
+    </section>
+  </main>
+  <footer>My Daily Tasks</footer>
+</body>
+</html>
